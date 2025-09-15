@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1" GroupingSetting="Access">
+  <Class Name="OficinaApi.Extensions.CollectionExtensions">
+    <Position X="3.25" Y="3.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAA=</HashCode>
+      <FileName>Extensions\CollectionExtensions.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OficinaApi.Endpoints.ClienteEndpoints">
+    <Position X="3.25" Y="1.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Endpoints\ClienteEndpoints.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OficinaApi.Models.AtualizarClienteModel">
+    <Position X="6" Y="1.25" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAEAA=</HashCode>
+      <FileName>Models\AtualizarClienteModel.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OficinaApi.Models.ClienteModel">
+    <Position X="8.25" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAgAAAAAAAAAEAAAAAAAAAAAAAAAAAAIAAEAA=</HashCode>
+      <FileName>Models\ClienteModel.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OficinaApi.Data.OficinaContext">
+    <Position X="0.75" Y="2" Width="1.75" />
+    <Compartments>
+      <Compartment Name="Nested Types" Collapsed="false" />
+    </Compartments>
+    <NestedTypes>
+      <Delegate Name="OficinaApi.Data.OficinaContext.GetConnection" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>Data\OficinaContext.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Delegate>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Data\OficinaContext.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

@@ -1,0 +1,106 @@
+[
+  {
+    "ContainingType": "OficinaApi.Endpoints.ClienteEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapClienteEndpoints\u003Eb__0_4",
+    "RelativePath": "atualizar-cliente",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cliente",
+        "Type": "OficinaApi.Models.AtualizarClienteModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OficinaApi.Endpoints.ClienteEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapClienteEndpoints\u003Eb__0_2",
+    "RelativePath": "buscar-cliente/{Id}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OficinaApi.Endpoints.ClienteEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapClienteEndpoints\u003Eb__0_0",
+    "RelativePath": "buscar-clientes",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OficinaApi.Endpoints.ClienteEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapClienteEndpoints\u003Eb__0_1",
+    "RelativePath": "criar-cliente",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cliente",
+        "Type": "OficinaApi.Models.ClienteModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OficinaApi.Endpoints.ClienteEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapClienteEndpoints\u003Eb__0_3",
+    "RelativePath": "excluir-cliente/{idCliente}",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idCliente",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
